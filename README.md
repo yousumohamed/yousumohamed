@@ -5,7 +5,7 @@
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> Hey there! I'm Yusuf M.abdi!
 
 <p align="center">
-  <img src="dark_mode.svg" width="90%" alt="GitHub Contributions" /> 
+  <img src="dark_mode_17_years.svg" width="90%" alt="GitHub Contributions" /> 
 </p>
 
 
